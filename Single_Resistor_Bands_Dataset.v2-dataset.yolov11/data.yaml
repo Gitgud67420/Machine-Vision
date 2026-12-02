@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['Black', 'Blue', 'Brown', 'Gold', 'Green', 'Grey', 'Orange', 'Purple', 'Red', 'Yellow']
+
+roboflow:
+  workspace: resistors-dataset
+  project: own-resistors-bands-dataset
+  version: 2
+  license: Private
+  url: https://app.roboflow.com/resistors-dataset/own-resistors-bands-dataset/2
